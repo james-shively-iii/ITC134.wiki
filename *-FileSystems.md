@@ -6,6 +6,6 @@
 
 •	Network (Google, Dropbox, OneDrive, Tresser, SyncU, SpiderOak)
 
-•	C:\users\me
+•	C:\users\me (This is for Windows)
 
-•	/home/
+•	/home/  (This is for OSx, Linux, iOS, and Android)
