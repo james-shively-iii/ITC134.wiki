@@ -2,14 +2,14 @@
 
 ### The following pages will be notes that I have taken in-class and will be updated after every class.  These notes will enable me to better comprehend everything within operating systems and what they take to be fully functional.
 
-[[* FileSystems]]
+[[1.*FileSystems*]]
 
-[[* Process Management]]
+[[2.*Process Management*]]
 
-[[* Permissions]]
+[[3.*Permissions*]]
 
-[[* Network]]
+[[4.*Network*]]
 
-[[* Resources]]
+[[5.*Resources*]]
 
-[[* Abstractions]]
+[[6.*Abstractions*]]
