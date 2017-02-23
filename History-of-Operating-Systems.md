@@ -1,4 +1,4 @@
-# History of Operating Systems and the Internet
+# History of Operating Systems
 ***
 ## Operating Systems
     [OS Development timeline]  
@@ -62,5 +62,3 @@
                  
 
 ***
-
-## Internet
