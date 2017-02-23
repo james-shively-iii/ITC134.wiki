@@ -1,5 +1,3 @@
-# History of Operating Systems
-***
 ## Operating Systems
     [OS Development timeline]  
          |
@@ -60,5 +58,5 @@
        |2001| 
        |2016|- Microsoft and Apple releases a number of their operating systems
                  
-
 ***
+## The Internet
