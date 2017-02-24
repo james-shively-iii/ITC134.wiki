@@ -82,4 +82,17 @@
          |
         1973 - CYCLADES demonstrates the first packet switch between three hosts
          |
-        2009
+        1976 - X.25 is finalized in a publication called "The Orange Book"
+         |          (X.25 was the first internet service provided and distributed
+         |          by telephone companies)
+         |
+       |1977|
+       |1979|- The IP (internet protocol) first experimental versions are tested
+         |
+        1978 - Hubert Zimmermann defines the OSI model
+         |
+        1984 - The ISO (Internation Organization for Standardization) refines
+         |          Zimmermann's OSI model and standardizes it
+         |
+        1990 - The ARPANET hardware is removed, being completely replaced by the
+         |          internet
