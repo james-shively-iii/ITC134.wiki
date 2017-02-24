@@ -60,3 +60,26 @@
                  
 ***
 ## The Internet
+    [Internet Development timeline]
+         |
+        1957 - The dawn of the internet - the first remote connection is created
+         |          and connected to a computer
+         |__ - Sputnik 1 is launched into space
+         |
+        1958 - The US creates DARPA
+         |
+        1962 - US discovers long-ranged missiles in Cuba which alerted them to
+         |          begin creating a decentralized network
+         |
+        
+        1966 - DARPA begins developing ARPANET (this paved the way for IMP to
+         |          interface with the mainframe [IMP subnet])
+         |__ - NWG creates the NCP (Network Control Protocol)
+         |__ - NCP is later replaced with TCP (Transmission Control Protocol)
+         |          [with TCP created, packet switching was born]
+         |
+        1972 - The design and staffing of CYCLADES begins
+         |
+        1973 - CYCLADES demonstrates the first packet switch between three hosts
+         |
+        2009
